@@ -5,7 +5,7 @@ permalink: /top100-cd/
 ---
 Dies ist die Liste unserer 100 beliebtesten Medien im Bereich __CDs__. 
 
-Ermittelt aus der Westerheimer Bücherei-Datenbank, Stand: _10.12.2026, 17:04 Uhr_. Die Reihenfolge ergibt sich der aus der Gesamtzahl der Ausleihvorgänge innerhalb der letzten 365 Tage sowie dem letzten Ausleihdatum.
+Ermittelt aus der Westerheimer Bücherei-Datenbank, Stand: _11.12.2026, 09:38 Uhr_. Die Reihenfolge ergibt sich der aus der Gesamtzahl der Ausleihvorgänge innerhalb der letzten 365 Tage sowie dem letzten Ausleihdatum.
 
 <table>
 <tr><td width="70%"><strong>Platz 1</strong><br><br><em>Hohage, Kai / Blum, Anna / Rysopp, Beate</em><br><br><a href="https://www.biblino.de/index.php?action=5&mnummer=12021031">Einhorn Paradies - Magie der Freundschaft</a></td><td><center><a href="https://www.biblino.de/index.php?action=5&mnummer=12021031"><img src="/images/mediacovers/x160/12021031.jpg" style="width: auto; height: auto;"></a></center></td></tr>
@@ -24,5 +24,4 @@ Ermittelt aus der Westerheimer Bücherei-Datenbank, Stand: _10.12.2026, 17:04 Uh
 <tr><td width="70%"><strong>Platz 14</strong><br><br><em>Schulze, Hanneliese</em><br><br><a href="https://www.biblino.de/index.php?action=5&mnummer=12017503">Eine unheimliche Nacht und andere Geschichten</a></td><td><center><a href="https://www.biblino.de/index.php?action=5&mnummer=12017503"><img src="/images/mediacovers/x160/12017503.jpg" style="width: auto; height: auto;"></a></center></td></tr>
 <tr><td width="70%"><strong>Platz 15</strong><br><br><em></em><br><br><a href="https://www.biblino.de/index.php?action=5&mnummer=12013513">Thomas & Seine Freunde  06/Nützliche Lokomotiven</a></td><td><center><a href="https://www.biblino.de/index.php?action=5&mnummer=12013513"><img src="/images/mediacovers/x160/12013513.jpg" style="width: auto; height: auto;"></a></center></td></tr>
 <tr><td width="70%"><strong>Platz 16</strong><br><br><em></em><br><br><a href="https://www.biblino.de/index.php?action=5&mnummer=12020307">Conni im Advent</a></td><td><center><a href="https://www.biblino.de/index.php?action=5&mnummer=12020307"><img src="/images/mediacovers/x160/12020307.jpg" style="width: auto; height: auto;"></a></center></td></tr>
-<tr><td width="70%"><strong>Platz 17</strong><br><br><em>Munck, Hedwig</em><br><br><a href="https://www.biblino.de/index.php?action=5&mnummer=12016504">Der kleine König - gewinnen und verlieren</a></td><td><center><a href="https://www.biblino.de/index.php?action=5&mnummer=12016504"><img src="/images/mediacovers/x160/12016504.jpg" style="width: auto; height: auto;"></a></center></td></tr>
 </table>
